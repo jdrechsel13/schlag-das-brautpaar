@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Schlag das … Emblem</title>
+  <desc id="desc">Neu gezeichnete gelbe Plakette zwischen zwei silbernen Lorbeerzweigen.</desc>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff300"/>
+      <stop offset="0.52" stop-color="#ffd000"/>
+      <stop offset="1" stop-color="#ff9d00"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#d9dde1"/>
+      <stop offset="0.68" stop-color="#858b92"/>
+      <stop offset="1" stop-color="#f5f6f7"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4b5055"/>
+      <stop offset="0.5" stop-color="#f1f3f5"/>
+      <stop offset="1" stop-color="#6c7278"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="blur"/>
+      <feOffset dy="20" result="offset"/>
+      <feColorMatrix in="offset" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="leafShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/>
+      <feOffset dx="5" dy="9" result="offset"/>
+      <feMerge><feMergeNode in="offset"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="leaf" d="M0 0 C34 -42 88 -40 126 -7 C91 29 39 34 0 0 Z"/>
+    <g id="branch">
+      <path d="M312 795 C190 650 177 455 305 246" fill="none" stroke="url(#stem)" stroke-width="23" stroke-linecap="round"/>
+      <g fill="url(#silver)" stroke="#4d5359" stroke-width="8" stroke-linejoin="round" filter="url(#leafShadow)">
+        <use href="#leaf" transform="translate(298 752) rotate(161) scale(.92)"/>
+        <use href="#leaf" transform="translate(270 681) rotate(174) scale(.9)"/>
+        <use href="#leaf" transform="translate(249 601) rotate(188) scale(.86)"/>
+        <use href="#leaf" transform="translate(247 518) rotate(201) scale(.82)"/>
+        <use href="#leaf" transform="translate(263 433) rotate(213) scale(.78)"/>
+        <use href="#leaf" transform="translate(294 353) rotate(226) scale(.7)"/>
+        <use href="#leaf" transform="translate(325 286) rotate(238) scale(.58)"/>
+        <use href="#leaf" transform="translate(310 748) rotate(18) scale(.88)"/>
+        <use href="#leaf" transform="translate(279 668) rotate(7) scale(.86)"/>
+        <use href="#leaf" transform="translate(260 586) rotate(-7) scale(.82)"/>
+        <use href="#leaf" transform="translate(263 499) rotate(-20) scale(.78)"/>
+        <use href="#leaf" transform="translate(283 414) rotate(-32) scale(.72)"/>
+        <use href="#leaf" transform="translate(316 337) rotate(-45) scale(.64)"/>
+      </g>
+    </g>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <use href="#branch"/>
+    <use href="#branch" transform="translate(1600 0) scale(-1 1)"/>
+    <path d="M440 306 H1160 L1238 350 Q1300 386 1300 500 Q1300 614 1238 650 L1160 694 H440 L362 650 Q300 614 300 500 Q300 386 362 350 Z"
+          fill="url(#plate)" stroke="#d18e00" stroke-width="12" stroke-linejoin="round"/>
+    <path d="M431 331 H1151" stroke="#fff8a5" stroke-width="8" stroke-linecap="round" opacity=".72"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Lautsprecher</title>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f5f6"/>
+      <stop offset="1" stop-color="#8b9299"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 205 H145 L274 94 Q300 72 300 112 V400 Q300 440 274 418 L145 307 H60 Q32 307 32 279 V233 Q32 205 60 205 Z"
+        fill="url(#body)" stroke="#4f565d" stroke-width="18" stroke-linejoin="round"/>
+  <g fill="none" stroke="#c9cdd1" stroke-width="30" stroke-linecap="round">
+    <path d="M354 176 Q402 224 354 272"/>
+    <path d="M404 126 Q494 224 404 322"/>
+  </g>
+</svg>

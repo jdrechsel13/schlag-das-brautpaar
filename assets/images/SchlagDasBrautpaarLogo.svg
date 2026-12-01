@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Schlag das … Hintergrund</title>
+  <desc id="desc">Neu gezeichneter grau-gelber Spielshow-Hintergrund mit leerer Plakette und Lorbeerzweigen.</desc>
+  <defs>
+    <radialGradient id="bgGlow">
+      <stop offset="0" stop-color="#bebebe" stop-opacity=".18"/>
+      <stop offset=".52" stop-color="#777" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#111" stop-opacity=".35"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff300"/>
+      <stop offset=".52" stop-color="#ffd000"/>
+      <stop offset="1" stop-color="#ff9d00"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".35" stop-color="#d9dde1"/>
+      <stop offset=".68" stop-color="#858b92"/>
+      <stop offset="1" stop-color="#f5f6f7"/>
+    </linearGradient>
+    <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4b5055"/>
+      <stop offset=".5" stop-color="#f1f3f5"/>
+      <stop offset="1" stop-color="#6c7278"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15" result="blur"/>
+      <feOffset dy="18" result="offset"/>
+      <feColorMatrix in="offset" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .58 0"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="leafShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="blur"/>
+      <feOffset dx="4" dy="7" result="offset"/>
+      <feMerge><feMergeNode in="offset"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="leaf" d="M0 0 C28 -36 74 -34 106 -6 C77 25 33 28 0 0 Z"/>
+    <g id="branch">
+      <path d="M580 838 C478 712 466 538 574 352" fill="none" stroke="url(#stem)" stroke-width="19" stroke-linecap="round"/>
+      <g fill="url(#silver)" stroke="#4d5359" stroke-width="7" stroke-linejoin="round" filter="url(#leafShadow)">
+        <use href="#leaf" transform="translate(568 800) rotate(161) scale(.92)"/>
+        <use href="#leaf" transform="translate(544 738) rotate(174) scale(.9)"/>
+        <use href="#leaf" transform="translate(526 670) rotate(188) scale(.86)"/>
+        <use href="#leaf" transform="translate(524 599) rotate(201) scale(.82)"/>
+        <use href="#leaf" transform="translate(538 527) rotate(213) scale(.78)"/>
+        <use href="#leaf" transform="translate(564 459) rotate(226) scale(.7)"/>
+        <use href="#leaf" transform="translate(590 401) rotate(238) scale(.58)"/>
+        <use href="#leaf" transform="translate(579 796) rotate(18) scale(.88)"/>
+        <use href="#leaf" transform="translate(552 728) rotate(7) scale(.86)"/>
+        <use href="#leaf" transform="translate(536 657) rotate(-7) scale(.82)"/>
+        <use href="#leaf" transform="translate(538 584) rotate(-20) scale(.78)"/>
+        <use href="#leaf" transform="translate(555 512) rotate(-32) scale(.72)"/>
+        <use href="#leaf" transform="translate(583 446) rotate(-45) scale(.64)"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#a9aaac"/>
+  <g fill="#55575a">
+    <path d="M960 540 L2960 540 L2808 1305 Z"/><path d="M960 540 L2374 1954 L1725 2388 Z"/>
+    <path d="M960 540 L960 2540 L195 2388 Z"/><path d="M960 540 L-454 1954 L-888 1305 Z"/>
+    <path d="M960 540 L-1040 540 L-888 -225 Z"/><path d="M960 540 L-454 -874 L195 -1308 Z"/>
+    <path d="M960 540 L960 -1460 L1725 -1308 Z"/><path d="M960 540 L2374 -874 L2808 -225 Z"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#bgGlow)"/>
+
+  <g filter="url(#shadow)">
+    <use href="#branch" transform="matrix(1 0 0 1.25 0 -142.5)"/>
+    <use href="#branch" transform="translate(1920 0) scale(-1 1) matrix(1 0 0 1.25 0 -142.5)"/>
+    <path d="M690 345 H1230 L1282 382 Q1330 413 1330 555 Q1330 697 1282 728 L1230 765 H690 L638 728 Q590 697 590 555 Q590 413 638 382 Z"
+          fill="url(#plate)" stroke="#d18e00" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M682 366 H1222" stroke="#fff8a5" stroke-width="7" stroke-linecap="round" opacity=".72"/>
+  </g>
+
+</svg>

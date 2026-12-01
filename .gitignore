@@ -1,0 +1,18 @@
+# Private source material and locally injected custom audio. Never commit these.
+/original/
+/custom-audio/
+/local-exports/
+/presentation/Schlag-das-Custom.pptx
+/obs/Schlag-das-Custom.json
+
+# Local OBS state and recordings
+*.log
+*.mkv
+*.mov
+*.mp4
+*.webm
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
