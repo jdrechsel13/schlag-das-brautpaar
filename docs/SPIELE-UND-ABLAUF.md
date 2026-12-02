@@ -144,8 +144,8 @@
 - **Publikum:** **1 Paar** aus dem Publikum – am besten ein Paar, das **möglichst schon lange verheiratet** ist (sorgt für großartige Dynamik: frisch verheiratet vs. alte Hasen!)
 - **Empfohlene Runden:** 8–12 Fragen
 
-> [!NOTE]
-> **Für alle Paare:** Die Vorlage nutzt hier als Beispiel farbige Karten (*Blau = Mann, Rot = Frau*). Für gleichgeschlechtliche Paare funktioniert das Spiel genauso gut – nehmt stattdessen einfach **zwei neutrale Farben** (je eine pro Person), **„Links / Rechts“** oder **Namenskarten**.
+> **Disclaimer – Offen für alle Paare:**
+> Dieses Projekt richtet sich selbstverständlich an **alle Paare** – wir unterstützen gleichgeschlechtliche Paare ausdrücklich und möchten niemanden ausschließen oder diskriminieren. Um die PowerPoint-Vorlage für den schnellen Einstieg möglichst einfach zu halten, geht das Beispiel bei *Paarwissen* von Mann und Frau aus (Blau = Mann, Rot = Frau). Für gleichgeschlechtliche Paare funktioniert das Spiel genauso gut: Nutzt stattdessen einfach zwei neutrale Farben (je eine pro Person), „Links / Rechts“ oder Namenskarten.
 
 ### Ablauf & Orga-Details
 - Beide Paare sitzen **Rücken an Rücken** (damit die Partner einander nicht sehen können).

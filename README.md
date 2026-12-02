@@ -16,8 +16,7 @@ Die Team-Anzeigen und Punktezähler liegen links und rechts neben dem Folieninha
 
 ![OBS Live-Ansicht im Spiel](docs/media/obs-safezone-overview.png)
 
-> [!TIP]
-> **Starter-Template & Inspiration:** Die mitgelieferte PowerPoint-Vorlage ([`presentation/Schlag-das-Vorlage.pptx`](presentation/Schlag-das-Vorlage.pptx)) ist bewusst nur ein **Baukasten mit 5 Beispielspielen und wenigen Beispielrunden**. Ergänze für eure Feier unbedingt **mehr Runden pro Spiel** (z. B. 6–10) und passe Spielauswahl sowie Fragen auf die **Hobbys, Reisen und Insider des Brautpaars** an. Viele fertige Ideen und Varianten findest du in **[docs/SPIELE-UND-ABLAUF.md](docs/SPIELE-UND-ABLAUF.md)**.
+> **Tipp – Starter-Template & Inspiration:** Die mitgelieferte PowerPoint-Vorlage ([`presentation/Schlag-das-Vorlage.pptx`](presentation/Schlag-das-Vorlage.pptx)) ist bewusst nur ein **Baukasten mit 5 Beispielspielen und wenigen Beispielrunden**. Ergänze für eure Feier unbedingt **mehr Runden pro Spiel** (z. B. 6–10) und passe Spielauswahl sowie Fragen auf die **Hobbys, Reisen und Insider des Brautpaars** an. Viele fertige Ideen und Varianten findest du in **[docs/SPIELE-UND-ABLAUF.md](docs/SPIELE-UND-ABLAUF.md)**.
 
 ---
 
